@@ -1,0 +1,133 @@
+Started by user admin
+Running as SYSTEM
+Building in workspace /home/hatch/workspace/devops-project/jenkins-home/workspace/student-feedback-portal-pipeline
+[student-feedback-portal-pipeline] $ /bin/bash /tmp/jenkins15775621891121841272.sh
+=== Stage: Checkout ===
+995d393 merge: dev into main for release 1.0.0
+963a970 merge: feature/feedback-form into dev
+3870045 ci: add Jenkins declarative pipeline and local pipeline scripts
+main
+=== Stage: Build ===
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.sachinyadav:student-feedback-portal >---------------
+[INFO] Building Student Feedback Portal 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ student-feedback-portal ---
+[INFO] Deleting /home/hatch/workspace/devops-project/devops-ci-cd-project/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ student-feedback-portal ---
+[INFO] skip non existing resourceDirectory /home/hatch/workspace/devops-project/devops-ci-cd-project/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ student-feedback-portal ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 7 source files with javac [debug release 17] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.789 s
+[INFO] Finished at: 2026-12-16T12:06:15Z
+[INFO] ------------------------------------------------------------------------
+=== Stage: Test ===
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.sachinyadav:student-feedback-portal >---------------
+[INFO] Building Student Feedback Portal 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ student-feedback-portal ---
+[INFO] skip non existing resourceDirectory /home/hatch/workspace/devops-project/devops-ci-cd-project/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ student-feedback-portal ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ student-feedback-portal ---
+[INFO] skip non existing resourceDirectory /home/hatch/workspace/devops-project/devops-ci-cd-project/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ student-feedback-portal ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ student-feedback-portal ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sachinyadav.feedback.FeedbackServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.172 s -- in com.sachinyadav.feedback.FeedbackServiceTest
+[INFO] Running com.sachinyadav.feedback.FeedbackValidationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in com.sachinyadav.feedback.FeedbackValidationTest
+[INFO] Running com.sachinyadav.feedback.HtmlUtilTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 s -- in com.sachinyadav.feedback.HtmlUtilTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.319 s
+[INFO] Finished at: 2026-12-16T12:06:22Z
+[INFO] ------------------------------------------------------------------------
+=== Stage: Package ===
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.sachinyadav:student-feedback-portal >---------------
+[INFO] Building Student Feedback Portal 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ student-feedback-portal ---
+[INFO] skip non existing resourceDirectory /home/hatch/workspace/devops-project/devops-ci-cd-project/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ student-feedback-portal ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ student-feedback-portal ---
+[INFO] skip non existing resourceDirectory /home/hatch/workspace/devops-project/devops-ci-cd-project/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ student-feedback-portal ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ student-feedback-portal ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- war:3.4.0:war (default-war) @ student-feedback-portal ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [student-feedback-portal] in [/home/hatch/workspace/devops-project/devops-ci-cd-project/target/student-feedback-portal]
+[INFO] Processing war project
+[INFO] Copying webapp resources [/home/hatch/workspace/devops-project/devops-ci-cd-project/src/main/webapp]
+[INFO] Building war: /home/hatch/workspace/devops-project/devops-ci-cd-project/target/student-feedback-portal.war
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.282 s
+[INFO] Finished at: 2026-12-16T12:06:26Z
+[INFO] ------------------------------------------------------------------------
+-rw-rw---- 1 root nogroup 21072 Dec 16 12:06 target/student-feedback-portal.war
+=== Stage: Archive ===
+total 24
+drwxrws--- 1 root nogroup    82 Dec 16 11:58 .
+drwxrws--- 1 root nogroup   148 Dec 16 12:06 ..
+-rw-rw---- 1 root nogroup 21072 Dec 16 12:06 student-feedback-portal-1.0.0-995d393.war
+=== Stage: Deploy to Tomcat ===
+=== Stage: Verify ===
+OK
+{
+  "status": "UP",
+  "application": "student-feedback-portal",
+  "version": "1.0.0",
+  "feedbackCount": 5,
+  "averageRating": 4.4,
+  "timestamp": "2026-12-16T12:06:34"
+}
+
+home HTTP 200
+PIPELINE SUCCESS
+Archiving artifacts
+Finished: SUCCESS

@@ -1,0 +1,13 @@
+$ curl -s http://localhost:8081/student-feedback-portal/health
+OK
+{
+  "status": "UP",
+  "application": "student-feedback-portal",
+  "version": "1.0.0",
+  "feedbackCount": 6,
+  "averageRating": 4.5,
+  "timestamp": "2026-12-16T11:58:29"
+}
+
+$ curl -s -o /dev/null -w "%{http_code}" http://localhost:8081/student-feedback-portal/home
+200

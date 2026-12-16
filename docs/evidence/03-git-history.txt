@@ -1,0 +1,18 @@
+$ git log --oneline --graph --all
+*   995d393 merge: dev into main for release 1.0.0
+|\  
+| *   963a970 merge: feature/feedback-form into dev
+| |\  
+| | * e61a806 docs: add architecture, setup guide and rollback runbook
+| |/  
+| * 3870045 ci: add Jenkins declarative pipeline and local pipeline scripts
+|/  
+* fa6a253 feat: add Student Feedback Portal Maven web application
+
+$ git branch -a
+  dev
+  feature/feedback-form
+* main
+
+$ git tag
+v1.0.0

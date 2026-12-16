@@ -1,0 +1,14 @@
+$ ls artifacts/
+student-feedback-portal-1.0.0-995d393.war
+$ ./scripts/rollback.sh (redeploy last archived WAR)
+Tomcat started.
+$ curl -s http://localhost:8081/student-feedback-portal/health
+OK
+{
+  "status": "UP",
+  "application": "student-feedback-portal",
+  "version": "1.0.0",
+  "feedbackCount": 5,
+  "averageRating": 4.4,
+  "timestamp": "2026-12-16T11:59:03"
+}
