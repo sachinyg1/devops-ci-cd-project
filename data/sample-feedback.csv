@@ -1,0 +1,31 @@
+name,email,feedback,rating,date
+Priya Sharma,priya.sharma@example.com,The DevOps practical sessions were very clear and the Jenkins lab helped me understand pipelines.,5,2026-01-12
+Rahul Verma,rahul.verma@example.com,Good course overall. More hands-on time with Tomcat deployment would make it even better.,4,2026-01-18
+Ananya Gupta,ananya.gupta@example.com,Maven build lifecycle was explained with real examples and the assignment structure is well organised.,5,2026-02-03
+Vikram Singh,vikram.singh@example.com,Sessions are useful but the pace during the Git branching topic felt a little fast.,3,2026-02-10
+Sneha Patel,sneha.patel@example.com,Loved the end-to-end CI/CD demo. Deploying the WAR file to Tomcat myself gave me real confidence.,5,2026-02-21
+Arjun Mehta,arjun.mehta@example.com,The trainer answered every doubt patiently and the lab exercises matched the theory well.,4,2026-03-02
+Kavita Rao,kavita.rao@example.com,Jenkins pipeline stages finally make sense now. The rollback discussion was very practical.,5,2026-03-08
+Rohan Kapoor,rohan.kapoor@example.com,Content is strong but I would like more practice questions before the final assessment.,4,2026-03-15
+Ishita Nair,ishita.nair@example.com,Excellent explanation of WAR packaging and how Tomcat deploys web applications.,5,2026-03-22
+Manish Kumar,manish.kumar@example.com,Good sessions overall. Network issues during one lab slowed things down a bit.,3,2026-03-29
+Divya Menon,divya.menon@example.com,The Git workflow with feature branches was taught step by step. Very helpful for beginners.,5,2026-04-05
+Aditya Joshi,aditya.joshi@example.com,Practical approach throughout. Building and deploying the same project repeatedly built confidence.,4,2026-04-12
+Pooja Desai,pooja.desai@example.com,Clear slides and good examples. The health check endpoint idea was a nice real-world touch.,5,2026-04-19
+Nikhil Reddy,nikhil.reddy@example.com,Sessions are informative but some topics need more time especially Jenkins credentials.,3,2026-04-26
+Shreya Bose,shreya.bose@example.com,The Maven dependency and plugin explanation cleared many doubts I had from college.,4,2026-05-03
+Karan Malhotra,karan.malhotra@example.com,Best part was seeing a failed build get fixed live instead of only watching perfect demos.,5,2026-05-10
+Neha Kulkarni,neha.kulkarni@example.com,Well-structured course. Weekend lab access would help working professionals practise more.,4,2026-05-17
+Varun Chawla,varun.chawla@example.com,Tomcat configuration and port setup were explained clearly with troubleshooting tips.,5,2026-05-24
+Ritu Agarwal,ritu.agarwal@example.com,Good learning experience. A short revision session before the project submission would help.,4,2026-05-31
+Sahil Khan,sahil.khan@example.com,The rollback runbook exercise felt like real production work. Very impressive.,5,2026-06-07
+Tanvi Shah,tanvi.shah@example.com,Friendly trainer and clear communication. Examples were simple and easy to follow.,5,2026-06-14
+Deepak Yadav,deepak.yadav@example.com,Useful course but the first week moved slowly before the interesting pipeline topics started.,3,2026-06-21
+Meera Iyer,meera.iyer@example.com,Unit testing with JUnit was covered well and connected nicely with the pipeline test stage.,4,2026-06-28
+Harsh Vardhan,harsh.vardhan@example.com,Deploying to Tomcat and verifying with curl made the whole CI/CD flow click for me.,5,2026-07-05
+Anjali Mishra,anjali.mishra@example.com,Good balance of theory and practice. More real project scenarios would be welcome.,4,2026-07-12
+Gaurav Tiwari,gaurav.tiwari@example.com,The assignment feedback was detailed and pointed out exactly where my pipeline could improve.,5,2026-07-19
+Simran Kaur,simran.kaur@example.com,Clear teaching and patient doubt clearing. I finally understand artifact archiving in Jenkins.,5,2026-07-26
+Abhishek Pandey,abhishek.pandey@example.com,Solid course overall. The setup guide could include more screenshots for beginners.,4,2026-08-02
+Farhan Sheikh,farhan.sheikh@example.com,Branching strategy and pull request flow were explained with a proper team example.,4,2026-08-09
+Lakshmi Prasad,lakshmi.prasad@example.com,Excellent project-based learning. I can now build test package and deploy a Java web app on my own.,5,2026-08-16
